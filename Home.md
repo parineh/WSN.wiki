@@ -14,7 +14,7 @@ To meet traffic requirements while ensuring security, ease of setup, and usage, 
 
 ### In the Transmitter Section:
 - Easy installation of the transmitter, located at the traffic controller.
-- Sampling of a minimum of one to a maximum of sixteen group signals (compatible with standard traffic controllers under SCATS such as Tyco, ATC, and QTC).
+- Sampling of a minimum of one to a maximum of sixteen signal groups (compatible with standard traffic controllers under SCATS such as Tyco, ATC, and QTC).
 - Configuration of Site-ID to prevent interference with neighboring sites.
 - Channel scanning for available frequency channels to utilize the best ones.
 - Protection of sensitive device settings with a password.
@@ -32,26 +32,123 @@ To meet traffic requirements while ensuring security, ease of setup, and usage, 
 - Configuration of Site-ID to prevent interference with neighboring sites.
 - Connection of sixteen receivers to the transmitter.
 - Assignment of module names for identification to the transmitter.
-- Provision of up to six group signals per receiver.
-- Capable of displaying duplicate group signals.
-- Assignment of group signal numbers for each output.
+- Provision of up to six signal groups per receiver.
+- Capable of displaying duplicate signal groups.
+- Assignment of signal group numbers for each output.
 - Individual color assignment for each output in flasher mode (yellow or red flashing).
 - Display of receiver module operation status using three LEDs.
 
 
 ## Wireless Communication System Structure
 
-In this section, the structure of the wireless communication system is elucidated. This system consists of two main components: the transmitter and the receiver. The transmitter samples outputs from the traffic controller and transmits the information to the receiver. The term "outputs from traffic controllers" refers to the voltage that controls the on/off status of traffic lights. This voltage, which may vary between 110 and 220 volts depending on different countries, is converted into other voltage levels. After necessary calculations and encoding, it is wirelessly transmitted. The receiver receives and retrieves the wireless information, then, based on the settings on the board, selects the desired group signals and turns them on or off on its outputs.
+In this section, the structure of the wireless communication system is elucidated. This system consists of two main components: the transmitter and the receiver. The transmitter samples outputs from the traffic controller and transmits the information to the receiver. The term "outputs from traffic controllers" refers to the voltage that controls the on/off status of traffic lights. This voltage, which may vary between 110 and 220 volts depending on different countries, is converted into other voltage levels. After necessary calculations and encoding, it is wirelessly transmitted. The receiver receives and retrieves the wireless information, then, based on the settings on the board, selects the desired signal groups and turns them on or off on its outputs.
 
 ![image](https://github.com/parineh/WSN/assets/88362316/ccb56925-9233-4338-a8b7-eb2b99026a3b)
 
-## General Transmitter Design
+### General Transmitter Design
 
 The transmitter section itself comprises two main parts: the sampling circuit and the control, logic, and wireless circuit. The communication between these two sections is as follows:
 
 ![01](https://github.com/parineh/WSN/assets/88362316/11bcfd9f-59e4-48ad-a4ee-edf0964b725d)
 
 According to the diagram, the transmitter section can perform sampling from all outputs of the traffic controller, but it is not mandatory to connect to all outputs. In other words, the transmitter system can be configured to operate with a minimum of one sampling board (four signal groups) up to a maximum of four sampling boards (sixteen signal groups). The number of sampling boards is recorded in the device menu. The sampling boards convert the status information of each signal group into voltage levels understandable by the transmitter board and transmit them to the transmitter board.
+
+
+### General Receiver Design
+
+In the receiver section, wireless data is received, decrypted, and analyzed. Based on the settings configured on the receiver board, a minimum of one or a maximum of six signal groups are selected. The relevant information is then transmitted to the output boards. The output boards serve as voltage-level converters capable of turning traffic lights on or off. This operation is performed according to the diagram below.
+
+![image](https://github.com/parineh/WSN/assets/88362316/3855497b-b8c6-421f-9cbb-6ad255c7eba5)
+
+## Hardware Design
+n this section, we examine the hardware architecture and features of the system. Given the system's structure, this section comprises five components,:
+
+- Sampling Board
+- Main Board
+- Radio Board
+- Receiver Board
+- Output Card
+
+
+### Structure of the Sampling Board
+
+Typically, the maximum number of definable signal groups in standard traffic controllers is 16. Considering that each signal group may include two or three outputs (for pedestrians or vehicles), for sampling from 16 signal groups, we require 48 inputs. To prevent the electronic board from becoming overly large and to simplify repairs and maintenance, these 48 inputs are divided into four boards. Additionally, with this modular design, for each active LCB (Output Controller Board in SCATS-based intelligent controllers), we need one sampling board. The method of connecting signal groups to the sampling board will be discussed in subsequent sections.
+
+![image](https://github.com/parineh/WSN/assets/88362316/718c5ea1-2695-4ab5-8be9-1969d9c190af)
+ 
+To maintain proper isolation between the pins sampling 220 volts, the pins on the Phoenix connector are spaced apart. Therefore, when connecting cables to the connector, this point should be considered to ensure safety.
+
+### Structure of the Main Board
+The transmitter board bears multiple responsibilities and plays a pivotal role in the system. Some of the tasks assigned to this board include:
+
+- Reading status information of group signals from the sampling boards.
+- Configuration settings related to the wireless module:
+  - Operating mode of the module
+  - Site-ID
+  - Coding and decoding of information
+- Establishing communication with receiver modules:
+  - Transmitting information related to group signals to the receivers
+  - Polling each module to determine its operational status
+  - Sending flashing commands to the intersection if at least one receiver's absence is confirmed
+- User interface for system settings:
+  - Adjusting the number of receiver modules
+  - Monitoring the presence or absence of modules
+  - Viewing communication error logs
+  - Determining the number of inputs by configuring active LCBs in the inputs
+  - Password modification
+  - Viewing module status:
+    - Input voltage
+    - Module temperature
+    - Received signal strength from the last exchanged frame
+- LEDs displaying system operation status.
+
+![image](https://github.com/parineh/WSN/assets/88362316/94be38e0-ed32-4dc3-b554-0daa4218d91c)
+
+Each of the sampling boards is connected from one side to terminals on the intelligent controller cabinet and from the other side to IDC connectors located on top of the transmitter board. The sampling boards connected to LCBs one to four are sequentially linked to the transmitter board from left to right.
+
+![image](https://github.com/parineh/WSN/assets/88362316/975e6a2a-510e-41d9-aaaa-3ed5aef37118)
+
+Settings Menu:
+![image](https://github.com/parineh/WSN/assets/88362316/c4daf7c1-b9df-42d7-bca0-ccebb89729e0)
+
+Site-ID Menu:
+![image](https://github.com/parineh/WSN/assets/88362316/0969733d-4afc-4702-930f-5095cbab7b58)
+
+Connection to Receivers Status LEDs:
+![image](https://github.com/parineh/WSN/assets/88362316/30360b31-afec-47f0-9ebf-d9152b0f5c79)
+![image](https://github.com/parineh/WSN/assets/88362316/d98ed9c2-2730-44cd-ab74-9e2a770c43d7)
+
+Voltage Indicator LEDs:
+![image](https://github.com/parineh/WSN/assets/88362316/f3e61bf6-8a8b-4508-92c6-682a484134f6)
+
+
+Radio Board:
+![image](https://github.com/parineh/WSN/assets/88362316/ed4a5fe8-9ad6-4963-bc14-b87ca1ef64a3)
+
+
+### Receiver Board:
+The receiver board has multiple capabilities within the system. Some of the functionalities of this board include:
+
+- Wirelessly receiving and decrypting data from the transmitter.
+- Configuring settings related to the wireless module:
+  - Module operating mode
+  - Site-ID
+  - Coding and decoding of data
+  - Receiving commands sent by the transmitter for operation in different modes:
+      - Normal mode: Receiving group signal data and displaying it on outputs.
+      - Flasher mode: Flashing outputs to maintain communication with the transmitter.
+  - Selecting the flashing color to determine priority in sensitive pathways.
+  - Detecting connection or disconnection from the transmitter and adjusting the flashing or normal operation accordingly.
+  - Selecting the group signals to display on outputs using embedded jumpers for each output.
+  - Determining the module code (a code used during the introduction of each receiver to the transmitter; also utilized by the transmitter to display connection status of receivers on LCD).
+  - LEDs for momentary system operation display.
+  - Displaying received signal strength through three LEDs.
+
+![image](https://github.com/parineh/WSN/assets/88362316/7a439d11-6cec-4aa5-bb2b-89420f841374)
+
+
+Each receiver module can control up to six group signals. To maintain consistency with the previous products of the Intelligent Transportation Systems company, output cards from this company, each capable of controlling five outputs, are utilized. Therefore, with four cards, we have twenty outputs at our disposal, which is sufficient since we are controlling six group signals (eighteen signals).
+
 
 
 
