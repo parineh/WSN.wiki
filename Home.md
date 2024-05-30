@@ -181,5 +181,20 @@ Expandable pedestrian push button trigger:
 
 ## Menu options
 
+![image](https://github.com/parineh/WSN/assets/88362316/6b25a7d4-3861-49f2-8d48-dea04e3f7e10)
 
+![image](https://github.com/parineh/WSN/assets/88362316/81ab5e77-fd0b-455e-9f4b-43883343df97)
+
+![image](https://github.com/parineh/WSN/assets/88362316/44e13223-292f-42ee-bfdb-486effcd9491)
+
+![image](https://github.com/parineh/WSN/assets/88362316/9e1f2290-599d-4f45-9a10-8dd29c9def13)
+
+![image](https://github.com/parineh/WSN/assets/88362316/a43083db-1862-44bb-842b-72fb0b3b636e)
+
+![image](https://github.com/parineh/WSN/assets/88362316/023021aa-4c5a-43d7-876e-b5213cd241bc)
+![image](https://github.com/parineh/WSN/assets/88362316/00e3b8e1-2b6d-4b7c-9ddf-6be944fe4e32)
+![image](https://github.com/parineh/WSN/assets/88362316/e67b7625-507d-46fb-ae29-1182a10eeea5)
+
+![image](https://github.com/parineh/WSN/assets/88362316/36fbc434-14f6-45bb-b7be-6e1db5f708e6)
+![image](https://github.com/parineh/WSN/assets/88362316/6532661d-d02b-401c-b866-19f3e1f558f7)
 
