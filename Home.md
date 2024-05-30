@@ -16,26 +16,25 @@ To meet traffic requirements while ensuring security, ease of setup, and usage, 
 - Easy installation of the transmitter, located at the traffic controller.
 - Sampling of a minimum of one to a maximum of sixteen signal groups (compatible with standard traffic controllers under SCATS such as Tyco, ATC, and QTC).
 - Configuration of Site-ID to prevent interference with neighboring sites.
-- Channel scanning for available frequency channels to utilize the best ones.
-- Protection of sensitive device settings with a password.
+- Power scanning on the available channels to utilize the best ones.
+- Protecting sensitive device settings with a password.
 - Determination of the number of receivers in the transmitter before or during operation.
 - Configuration of the number of active sampling inputs before or during operation.
-- Real-time counting of receivers and determination of their communication status (disconnected or connected), displayed on an LCD screen.
+- Real-time polling of the receiver modules and determination of their communication status (disconnected or connected), displayed on an LCD screen.
 - Display of module operating voltage, temperature, and received signal strength.
 - Logging of communication errors within the system.
-- Ability to change passwords.
 - Detection of potential operational issues at the intersection and issuance of flashing commands to all receivers for fault rectification.
 - LED status display for transmitter module operation and network status using three LEDs.
 
 ### In the Receiver Section:
 - Easy installation of receivers, situated at the traffic lights.
 - Configuration of Site-ID to prevent interference with neighboring sites.
-- Connection of sixteen receivers to the transmitter.
-- Assignment of module names for identification to the transmitter.
+- Connection of up to sixteen receivers to the transmitter.
+- Assignment of module names while sending data to the transmitter.
 - Provision of up to six signal groups per receiver.
-- Capable of displaying duplicate signal groups.
+- Provision of duplicate signal groups.
 - Assignment of signal group numbers for each output.
-- Individual color assignment for each output in flasher mode (yellow or red flashing).
+- Individual color assignment for each output separately in the flasher mode (yellow or red flashing).
 - Display of receiver module operation status using three LEDs.
 
 
