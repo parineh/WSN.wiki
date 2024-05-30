@@ -44,16 +44,6 @@ In this section, the structure of the wireless communication system is elucidate
 
 ![image](https://github.com/parineh/WSN/assets/88362316/ccb56925-9233-4338-a8b7-eb2b99026a3b)
 
-The company asked us to design based on their readily available output cards:
-
-![image](https://github.com/parineh/WSN/assets/88362316/5ed2f843-d2fc-45cd-a0e4-97c2d89a5fb9)
-
-So the connection in the receiver side would be like:
-
-![image](https://github.com/parineh/WSN/assets/88362316/142c34f1-504a-46af-aae6-9a809b5ab7a6)
-![image](https://github.com/parineh/WSN/assets/88362316/578cd59f-00c3-4a2d-8705-afd1a9502a86)
-
-
 
 ### General Transmitter Design
 
@@ -69,6 +59,18 @@ According to the diagram, the transmitter section can perform sampling from all 
 In the receiver section, wireless data is received, decrypted, and analyzed. Based on the settings configured on the receiver board, a minimum of one or a maximum of six signal groups are selected. The relevant information is then transmitted to the output boards. The output boards serve as voltage-level converters capable of turning traffic lights on or off. This operation is performed according to the diagram below.
 
 ![image](https://github.com/parineh/WSN/assets/88362316/3855497b-b8c6-421f-9cbb-6ad255c7eba5)
+
+The company asked us to design based on their readily available output cards:
+
+![image](https://github.com/parineh/WSN/assets/88362316/5ed2f843-d2fc-45cd-a0e4-97c2d89a5fb9)
+
+So the connection in the receiver side would be like:
+
+![image](https://github.com/parineh/WSN/assets/88362316/142c34f1-504a-46af-aae6-9a809b5ab7a6)
+![image](https://github.com/parineh/WSN/assets/88362316/578cd59f-00c3-4a2d-8705-afd1a9502a86)
+
+
+
 
 ## Hardware Design
 n this section, we examine the hardware architecture and features of the system. Given the system's structure, this section comprises five components,:
