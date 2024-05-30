@@ -39,3 +39,12 @@ To meet traffic requirements while ensuring security, ease of setup, and usage, 
 - Display of receiver module operation status using three LEDs.
 
 
+## Wireless Communication System Structure
+
+In this section, the structure of the wireless communication system is elucidated. This system consists of two main components: the transmitter and the receiver. The transmitter samples outputs from the traffic controller and transmits the information to the receiver. The term "outputs from traffic controllers" refers to the voltage that controls the on/off status of traffic lights. This voltage, which may vary between 110 and 220 volts depending on different countries, is converted into other voltage levels. After necessary calculations and encoding, it is wirelessly transmitted. The receiver receives and retrieves the wireless information, then, based on the settings on the board, selects the desired group signals and turns them on or off on its outputs.
+
+![image](https://github.com/parineh/WSN/assets/88362316/ccb56925-9233-4338-a8b7-eb2b99026a3b)
+
+![01](https://github.com/parineh/WSN/assets/88362316/11bcfd9f-59e4-48ad-a4ee-edf0964b725d)
+
+
