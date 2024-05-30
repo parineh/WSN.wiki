@@ -44,6 +44,16 @@ In this section, the structure of the wireless communication system is elucidate
 
 ![image](https://github.com/parineh/WSN/assets/88362316/ccb56925-9233-4338-a8b7-eb2b99026a3b)
 
+The company asked us to design based on their readily available output cards:
+![image](https://github.com/parineh/WSN/assets/88362316/5ed2f843-d2fc-45cd-a0e4-97c2d89a5fb9)
+
+So the connection in the receiver side would be like:
+
+![image](https://github.com/parineh/WSN/assets/88362316/142c34f1-504a-46af-aae6-9a809b5ab7a6)
+![image](https://github.com/parineh/WSN/assets/88362316/578cd59f-00c3-4a2d-8705-afd1a9502a86)
+
+
+
 ### General Transmitter Design
 
 The transmitter section itself comprises two main parts: the sampling circuit and the control, logic, and wireless circuit. The communication between these two sections is as follows:
