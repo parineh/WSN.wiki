@@ -119,10 +119,12 @@ Connection to Receivers Status LEDs:
 ![image](https://github.com/parineh/WSN/assets/88362316/d98ed9c2-2730-44cd-ab74-9e2a770c43d7)
 
 Voltage Indicator LEDs:
+
 ![image](https://github.com/parineh/WSN/assets/88362316/f3e61bf6-8a8b-4508-92c6-682a484134f6)
 
 
 Radio Board:
+
 ![image](https://github.com/parineh/WSN/assets/88362316/ed4a5fe8-9ad6-4963-bc14-b87ca1ef64a3)
 
 
@@ -146,8 +148,35 @@ The receiver board has multiple capabilities within the system. Some of the func
 
 ![image](https://github.com/parineh/WSN/assets/88362316/7a439d11-6cec-4aa5-bb2b-89420f841374)
 
+![image](https://github.com/parineh/WSN/assets/88362316/5eb3e468-0228-476b-a2af-61f56ce41f85)
 
 Each receiver module can control up to six group signals. To maintain consistency with the previous products of the Intelligent Transportation Systems company, output cards from this company, each capable of controlling five outputs, are utilized. Therefore, with four cards, we have twenty outputs at our disposal, which is sufficient since we are controlling six group signals (eighteen signals).
+
+
+Assigning the signal groups to the outputs:
+
+![image](https://github.com/parineh/WSN/assets/88362316/0e7b037b-0a93-445b-8310-3d26993adeff)
+![image](https://github.com/parineh/WSN/assets/88362316/17d76806-c445-42c5-bb9d-50d38c2f0351)
+
+Define the receiver module code:
+
+![image](https://github.com/parineh/WSN/assets/88362316/b81c6ddb-3932-4711-a39c-611a60f5d067)
+![image](https://github.com/parineh/WSN/assets/88362316/7fcf1d6d-f384-4ee3-99f1-b43dd612c741)
+
+Defining the color of the flasher mode (Yellow or Red):
+
+![image](https://github.com/parineh/WSN/assets/88362316/4b99c919-271f-4861-b3ac-15218999dbbd)
+![image](https://github.com/parineh/WSN/assets/88362316/e732a870-ea9a-4660-bb7e-d23aacc328d5)
+
+
+Defining Site-ID:
+
+![image](https://github.com/parineh/WSN/assets/88362316/404de2a7-5bb3-42e2-91ef-954315296891)
+
+
+Expandable pedestrian push button trigger:
+![image](https://github.com/parineh/WSN/assets/88362316/3ec552fc-c3fa-4091-ab67-191e3540231f)
+
 
 
 
