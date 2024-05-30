@@ -45,6 +45,13 @@ In this section, the structure of the wireless communication system is elucidate
 
 ![image](https://github.com/parineh/WSN/assets/88362316/ccb56925-9233-4338-a8b7-eb2b99026a3b)
 
+## General Transmitter Design
+
+The transmitter section itself comprises two main parts: the sampling circuit and the control, logic, and wireless circuit. The communication between these two sections is as follows:
+
 ![01](https://github.com/parineh/WSN/assets/88362316/11bcfd9f-59e4-48ad-a4ee-edf0964b725d)
+
+According to the diagram, the transmitter section can perform sampling from all outputs of the traffic controller, but it is not mandatory to connect to all outputs. In other words, the transmitter system can be configured to operate with a minimum of one sampling board (four signal groups) up to a maximum of four sampling boards (sixteen signal groups). The number of sampling boards is recorded in the device menu. The sampling boards convert the status information of each signal group into voltage levels understandable by the transmitter board and transmit them to the transmitter board.
+
 
 
