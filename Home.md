@@ -29,30 +29,29 @@ Assessments conducted reveal that up to 70% of malfunctions in intelligent traff
 To meet traffic requirements while ensuring security, ease of setup, and usage, the wireless communication system features specific attributes.
 
 ### In the Transmitter Section:
-- Easy installation of the transmitter, located at the traffic controller.
-- Sampling of a minimum of one to a maximum of sixteen signal groups (compatible with standard traffic controllers under SCATS such as Tyco, ATC, and QTC).
-- Configuration of Site-ID to prevent interference with neighboring sites.
-- Power scanning on the available channels to utilize the best ones.
-- Protecting sensitive device settings with a password.
-- Determination of the number of receivers in the transmitter before or during operation.
-- Configuration of the number of active sampling inputs before or during operation.
-- Real-time polling of the receiver modules and determination of their communication status (disconnected or connected), displayed on an LCD screen.
-- Display of module operating voltage, temperature, and received signal strength.
-- Logging of communication errors within the system.
-- Detection of potential operational issues at the intersection and issuance of flashing commands to all receivers for fault rectification.
-- LED status display for transmitter module operation and network status using three LEDs.
+- Facilitates easy installation of the transmitter, located at the traffic controller.
+- Supports sampling of a minimum of one to a maximum of sixteen signal groups, compatible with standard traffic controllers under SCATS, including Tyco, ATC, and QTC.
+- Configures Site-ID to prevent interference with neighboring sites.
+- Performs power scanning on available channels to select the optimal ones.
+- Protects sensitive device settings with a password.
+- Determines the number of receivers connected to the transmitter before or during operation.
+- Configures the number of active sampling inputs before or during operation.
+- Conducts real-time polling of the receiver modules to ascertain their communication status (disconnected or connected), displayed on an LCD screen.
+- Displays module operating voltage, temperature, and received signal strength.
+- Logs communication errors within the system.
+- Detects potential operational issues at the intersection and issues flashing commands to all receivers for fault rectification.
+- Uses three LEDs to display the transmitter module operation and network status.
 
 ### In the Receiver Section:
-- Easy installation of receivers, situated at the traffic lights.
-- Configuration of Site-ID to prevent interference with neighboring sites.
-- Connection of up to sixteen receivers to the transmitter.
-- Assignment of module names while sending data to the transmitter.
-- Provision of up to six signal groups per receiver.
-- Provision of duplicate signal groups.
-- Assignment of signal group numbers for each output.
-- Individual color assignment for each output separately in the flasher mode (yellow or red flashing).
-- Display of receiver module operation status using three LEDs.
-
+- Facilitates straightforward installation of receivers at traffic light locations.
+- Configure Site-ID to prevent interference with adjacent sites.
+- Supports the connection of up to sixteen receivers to a single transmitter.
+- Allows assignment of module names for data transmission to the transmitter.
+- Provides up to six signal groups per receiver.
+- Includes provision for duplicate signal groups.
+- Enables assignment of signal group numbers for each output.
+- Allows individual color assignments for each output in flasher mode (yellow or red flashing).
+- Displays receiver module operation status via three LEDs.
 
 ## Wireless Communication System Structure
 
