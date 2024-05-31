@@ -7,7 +7,8 @@ This segment delves into the rationale behind employing a wireless communication
 Presently, all conventional traffic signal controllers, both fixed-timed and adaptive, rely on cable connections to interact with the installed equipment at intersections. However, these conventional methods face significant issues:
 
 - Feasibility: In some scenarios, using cables to interconnect equipment at an intersection is not feasible, such as controlling traffic lights on one side of an overpass while the traffic controller is on the opposite side.- Cost and Time: Cable connections are both costly and time-consuming, during installation and maintenance.
-- Vulnerability: Cables are vulnerable to environmental factors that can cause disconnections.- Interference: Cables can transfer unwanted materials such as reactive power or various types of noise.
+- Vulnerability: Cables are vulnerable to environmental factors that can cause disconnections.
+- Interference: Cables can transfer unwanted materials such as reactive power or various types of noise.
 
 Given these challenges, there is a strong motivation to develop a new method for interconnecting traffic control equipment:
 
