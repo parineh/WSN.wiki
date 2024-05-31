@@ -2,13 +2,29 @@
 
 This segment delves into the rationale behind employing a wireless communication system.
 
-## 1 Challenges Associated with Cable Deployment
+## 1 Background and Motivation for Wireless System
 
-Presently, all conventional traffic signal controllers both fixed-timed and intelligent, rely on cable connections to interact with the installed equipment at an intersection. In response to observed installation and operational challenges encountered with traffic control systems, particularly in roadway settings, the proposition of a wireless communication system between the equipment stationed at intersections emerges. These challenges encompass difficulties or impossibilities associated with conventional cable routing in select roadways, such as controlling the traffic lights or other equipment on one side of an overpass while the traffic controller resides on the opposite side, as well as recurrent cable disconnection due to various factors. This includes high costs associated with installation and maintenance, along with protracted implementation timelines. Assessments conducted reveal that up to 70% of malfunctions in the intelligent traffic controllers under the SCATS system are attributable to LCB boards, with a substantial portion of these issues stemming from cable-related connections or the transmission of reactive power from faulty traffic signals. Consequently, the implementation of a wireless system, facilitating isolation between the controller and the lights, mitigates the likelihood of such challenges arising.
+Presently, all conventional traffic signal controllers, both fixed-timed and adaptive, rely on cable connections to interact with the installed equipment at intersections. However, these conventional methods face significant issues:
 
-In addition to addressing previous challenges, the wireless communication system offers straightforward implementation and usage, coupled with remarkable flexibility. By considering specific features, transmitter and receiver modules can be easily configured and deployed to be used at any intersection. Furthermore, the system boasts comprehensive security, ensuring resistance to unauthorized access.
+- Feasibility: In some scenarios, using cables to interconnect equipment at an intersection is not feasible, such as controlling traffic lights on one side of an overpass while the traffic controller is on the opposite side.- Cost and Time: Cable connections are both costly and time-consuming, during installation and maintenance.
+- Vulnerability: Cables are vulnerable to environmental factors that can cause disconnections.- Interference: Cables can transfer unwanted materials such as reactive power or various types of noise.
 
-## 2 General Operation Overview of the Wireless Communication System
+Given these challenges, there is a strong motivation to develop a new method for interconnecting traffic control equipment:
+
+- Cost and Speed: A system that is cheaper and faster to install and maintain.
+- Security: Ensuring the system is secure and safe against intrusions.
+- Comprehensive Coverage: The wireless network must account for all possible scenarios, including the introduction of necessary equipment, continuous monitoring of equipment presence, and how the system reacts if any equipment is removed from or joined to the network.
+- Expandability: The system should be easily expandable.
+- Ease of Implementation: Settings must be straightforward to implement.
+
+The project aims to achieve these motivations, with specific goals including:
+
+- SCATS Compatibility: Establishing connections between SCATS-compatible intelligent traffic controllers and traffic signal heads.
+- SCATS-Inspired Configuration: Implementing a network configuration inspired by SCATS parameters and compatible with it.
+
+Assessments conducted reveal that up to 70% of malfunctions in intelligent traffic controllers under the SCATS system are attributable to LCB boards, with a substantial portion of these issues stemming from cable-related connections or the transmission of reactive power from faulty traffic signals. Consequently, implementing a wireless system that facilitates isolation between the controller and the lights can significantly reduce the likelihood of such challenges arising.
+
+## 2 General Operation Overview of Wireless Communication System
 
 To meet traffic requirements while ensuring security, ease of setup, and usage, the wireless communication system features specific attributes.
 
